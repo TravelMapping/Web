@@ -37,10 +37,10 @@ along with other users' stats and maps.
      echo '<li><a href="https://travelmapping.net/">a production site that tracks highway travels</a></li>';
   }
   if ($tmmode_p != "railways") {
-     echo '<li><a href="https://tmrail.teresco.org/">a site very early in development that tracks railway travels</a></li>';
+     echo '<li><a href="https://rail.travelmapping.net/">a site still in development that tracks railway travels</a></li>';
   }
 ?>
-  <li><a href="https://tmairports.teresco.org">a site that tracks airport visits</a></li>
+  <li><a href="https://airport.travelmapping.net">a site that tracks airport visits</a></li>
   <li><a href="/ios/">an independently developed app for iPhone and iPad</a></li>
   </ul>
 </p>
