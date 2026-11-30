@@ -1350,11 +1350,16 @@ function tm_shield_generate($r, $force_reload = false) {
 			$svg = str_replace("***SUFFIX***", $suffix, $svg);
             break;	
 		
-        case 'chnbjs':
+        case 'chnahs':
+		case 'chnbjs':
 		case 'chngds':
+		case 'chnhes':
 		case 'chnhis':
+		case 'chnhls':
 		case 'chnjls':
+		case 'chnlns':
 		case 'chnnxs':
+		case 'chnqhs':
 		case 'chnsf':
 		case 'chnshs':
 		case 'chntjs':
