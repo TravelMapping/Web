@@ -1350,20 +1350,8 @@ function tm_shield_generate($r, $force_reload = false) {
 			$svg = str_replace("***SUFFIX***", $suffix, $svg);
             break;	
 		
-        case 'chnahs':
-		case 'chnbjs':
-		case 'chngds':
-		case 'chnhes':
-		case 'chnhis':
-		case 'chnhls':
-		case 'chnjls':
-		case 'chnlns':
-		case 'chnnxs':
-		case 'chnqhs':
+        case preg_match('/chn[a-z]{2}s/', $row['systemName']) ? $row['systemName'] : !$row['systemName']:
 		case 'chnsf':
-		case 'chnshs':
-		case 'chntjs':
-		case 'chnxzs':
             $routeNum = substr($row['route'], 0, 3);
 			$suffix = substr($row['route'], 3);
             if (strlen($row['route']) > 3) {
