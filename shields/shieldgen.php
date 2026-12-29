@@ -1341,10 +1341,14 @@ function tm_shield_generate($r, $force_reload = false) {
             break;
 
 		case 'chng':
+		case 'chngp':
 			$routeNum = substr($row['route'], 0, 3);
 			$suffix = substr($row['route'], 3);
             if (strlen($row['route']) > 3) {
                 $svg = file_get_contents("{$dir}/template_chng_wide.svg");
+            }
+            else {
+                $svg = file_get_contents("{$dir}/template_chng.svg");
             }
             $svg = str_replace("***NUMBER***", $routeNum, $svg);
 			$svg = str_replace("***SUFFIX***", $suffix, $svg);
